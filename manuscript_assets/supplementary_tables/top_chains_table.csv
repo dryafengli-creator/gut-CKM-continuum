@@ -1,0 +1,61 @@
+taxon,trait,gene,outcome,domain,L1_p,L4_tier,L4_n_tissue,L4_fdr,L3_tissue,L3_fdr
+genus.unknowngenus.id.2001,N-acetyl-1-methylhistidine levels,ALMS1P,eGFR,K,0.0092601081764282,A,10,1.4643481398613331e-06,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.Fusicatenibacter.id.11305,N-acetylglutamine levels,ALMS1P,eGFR,K,0.0316186594898122,A,10,2.162006423657143e-17,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+family.Alcaligenaceae.id.2875,Methionine sulfone levels,ALMS1P,eGFR,K,0.0451885406993636,A,10,2.944981919458736e-19,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.unknowngenus.id.2001,N-acetylglutamine levels,ALMS1P,eGFR,K,0.0045391063998766,A,10,2.6289894932827e-14,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.unknowngenus.id.1000005479,N-acetyltyrosine levels,ALMS1P,eGFR,K,0.0376299748227834,A,6,1.7379316922736697e-06,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus..Eubacteriumcoprostanoligenesgroup.id.11375,N-acetylleucine levels,ALMS1P,eGFR,K,0.0404016463691341,A,9,2.5056156159571903e-12,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+phylum.Actinobacteria.id.400,N-acetylglutamine levels,ALMS1P,eGFR,K,0.0200869505766048,A,10,2.7176018781003746e-19,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.unknowngenus.id.1000005479,N-acetyl-1-methylhistidine levels,ALMS1P,eGFR,K,0.004037392847619,A,10,1.3956380762916496e-08,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.Alloprevotella.id.961,N-acetyl-3-methylhistidine levels,ALMS1P,eGFR,K,0.0003097712987093,A,12,3.9533428471901236e-14,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+family.Streptococcaceae.id.1850,N-acetyl-1-methylhistidine levels,ALMS1P,eGFR,K,0.0391291045767013,A,10,1.4051837327957948e-10,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.unknowngenus.id.1000001215,N-acetyl-1-methylhistidine levels,ALMS1P,eGFR,K,0.0061306619183744,A,10,1.4051837327957948e-10,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+family.Methanobacteriaceae.id.121,N-acetylhistidine levels,ALMS1P,eGFR,K,0.0024777027752878,A,8,1.4055595732047058e-07,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.Fusicatenibacter.id.11305,Methionine sulfone levels,ALMS1P,eGFR,K,0.0134664759829938,A,10,6.06749338276036e-08,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+family.BacteroidalesS24.7group.id.11173,N-acetyl-3-methylhistidine levels,ALMS1P,eGFR,K,0.016666308557095,A,12,1.7351423882369098e-21,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+order.Coriobacteriales.id.810,N-acetylphenylalanine levels,ALMS1P,eGFR,K,0.0254828300352303,A,9,2.139464680806324e-08,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.Barnesiella.id.944,N-acetylleucine levels,ALMS1P,eGFR,K,0.0154924866441851,A,9,2.2589619870936227e-06,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+family.Alcaligenaceae.id.2875,N-acetylphenylalanine levels,ALMS1P,eGFR,K,0.0210151526179156,A,9,1.82950383425641e-21,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.Parabacteroides.id.954,N-acetyl-1-methylhistidine levels,ALMS1P,eGFR,K,0.0352662142294763,A,10,2.276759914049383e-17,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+class.Actinobacteria.id.419,Methionine sulfone levels,ALMS1P,eGFR,K,0.0015506831936923,A,10,1.2160299332867467e-11,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+class.Melainabacteria.id.1589,N-acetyl-1-methylhistidine levels,ALMS1P,eGFR,K,0.0063508366799381,A,10,5.737345935290811e-25,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+family.Ruminococcaceae.id.2050,N-acetylhistidine levels,ALMS1P,eGFR,K,0.0249529066854163,A,8,6.124286172383562e-11,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.Alloprevotella.id.961,N-acetyl-1-methylhistidine levels,ALMS1P,eGFR,K,0.0120058628583489,A,10,2.852847415432836e-19,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+phylum.Verrucomicrobia.id.3982,N-acetylglutamine levels,ALMS1P,eGFR,K,0.0279431337938876,A,10,1.3745402438881263e-10,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.Akkermansia.id.4037,N-acetyl-1-methylhistidine levels,ALMS1P,eGFR,K,0.0297093630095863,A,10,2.852847415432836e-19,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.Bifidobacterium.id.436,N-acetylhistidine levels,ALMS1P,eGFR,K,0.0081851324879056,A,8,1.7025993942019802e-15,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.Anaerotruncus.id.2054,N-acetyl-3-methylhistidine levels,ALMS1P,eGFR,K,0.0347203605508939,A,12,1.7351423882369098e-21,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+order.Burkholderiales.id.2874,N-acetylphenylalanine levels,ALMS1P,eGFR,K,0.0404399619161635,A,9,1.82950383425641e-21,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+order.Burkholderiales.id.2874,N-acetylhistidine levels,ALMS1P,eGFR,K,0.0092559814435235,A,8,6.8884327490961536e-06,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+family.Peptostreptococcaceae.id.2042,N-acetylhistidine levels,ALMS1P,eGFR,K,0.025250187856038,A,8,6.124286172383562e-11,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+phylum.Verrucomicrobia.id.3982,N-acetylphenylalanine levels,ALMS1P,eGFR,K,0.0100051750843365,A,9,1.82950383425641e-21,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.Blautia.id.1992,N-acetylhistidine levels,ALMS1P,eGFR,K,0.0061351543769569,A,8,5.359169508266667e-12,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+family.Verrucomicrobiaceae.id.4036,N-acetyl-1-methylhistidine levels,ALMS1P,eGFR,K,0.029655198240708,A,10,5.737345935290811e-25,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.Hungatella.id.11306,N-acetylglutamine levels,ALMS1P,eGFR,K,0.0060747934654194,A,10,5.2612509784608705e-25,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+class.Coriobacteriia.id.809,N-acetylphenylalanine levels,ALMS1P,eGFR,K,0.0254828300352303,A,9,1.1201589561835695e-16,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+family.BacteroidalesS24.7group.id.11173,N-acetylkynurenine (2) levels,ALMS1P,eGFR,K,0.0046824380193836,A,9,1.3688376836814817e-22,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.Blautia.id.1992,N-acetyltyrosine levels,ALMS1P,eGFR,K,0.0037887516748854,A,6,6.004934024667825e-17,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.Escherichia.Shigella.id.3504,N-acetyltyrosine levels,ALMS1P,eGFR,K,0.0163794130400638,A,6,1.813110007305812e-08,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.RuminococcaceaeUCG002.id.11360,N-acetylleucine levels,ALMS1P,eGFR,K,0.0027341506558556,A,9,2.2589619870936227e-06,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.Escherichia.Shigella.id.3504,N-acetylphenylalanine levels,ALMS1P,eGFR,K,0.0401317040226769,A,9,1.1201589561835695e-16,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.Escherichia.Shigella.id.3504,N-acetylkynurenine (2) levels,ALMS1P,eGFR,K,0.0242201615681838,A,9,2.1546100589639849e-13,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.Bifidobacterium.id.436,Methionine sulfone levels,ALMS1P,eGFR,K,0.0483623416762982,A,10,2.5684163376000004e-23,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.Clostridiumsensustricto1.id.1873,N-acetyltyrosine levels,ALMS1P,eGFR,K,0.0282781806601137,A,6,6.004934024667825e-17,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+order.Actinomycetales.id.420,N-acetylkynurenine (2) levels,ALMS1P,eGFR,K,0.0295037029710205,A,9,2.1546100589639849e-13,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+class.Verrucomicrobiae.id.4029,N-acetyl-1-methylhistidine levels,ALMS1P,eGFR,K,0.0297496045849798,A,10,2.852847415432836e-19,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.Alistipes.id.968,N-acetylleucine levels,ALMS1P,eGFR,K,0.0466864703637274,A,9,2.2589619870936227e-06,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.Terrisporobacter.id.11348,N-acetyltyrosine levels,ALMS1P,eGFR,K,0.0326784051141756,A,6,1.813110007305812e-08,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.Barnesiella.id.944,N-acetylglutamine levels,ALMS1P,eGFR,K,0.0202857595919249,A,10,2.6289894932827e-14,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.unknowngenus.id.1000005479,N-acetylkynurenine (2) levels,ALMS1P,eGFR,K,0.0046824380193836,A,9,5.147867012029167e-16,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+family.unknownfamily.id.1000001214,N-acetyl-1-methylhistidine levels,ALMS1P,eGFR,K,0.0061306619183744,A,10,5.737345935290811e-25,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+family.Desulfovibrionaceae.id.3169,N-acetyl-3-methylhistidine levels,ALMS1P,eGFR,K,0.0341891861814302,A,12,3.3677459331389165e-12,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.unknowngenus.id.1000005479,N-acetylglutamine levels,ALMS1P,eGFR,K,0.0306287336509374,A,10,6.798279108965517e-13,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+family.Actinomycetaceae.id.421,N-acetylkynurenine (2) levels,ALMS1P,eGFR,K,0.0291524358785692,A,9,1.3688376836814817e-22,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus..Eubacteriumxylanophilumgroup.id.14375,Methionine sulfone levels,ALMS1P,eGFR,K,0.0027231339947514,A,10,8.203675028021545e-13,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+genus.unknowngenus.id.1000005479,N-acetyl-3-methylhistidine levels,ALMS1P,eGFR,K,0.016666308557095,A,12,3.3677459331389165e-12,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+class.Methanobacteria.id.119,N-acetylhistidine levels,ALMS1P,eGFR,K,0.0024777027752878,A,8,3.6446373807881483e-19,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+family.BacteroidalesS24.7group.id.11173,N-acetyl-1-methylhistidine levels,ALMS1P,eGFR,K,0.004037392847619,A,10,5.737345935290811e-25,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+family.BacteroidalesS24.7group.id.11173,N-acetyltyrosine levels,ALMS1P,eGFR,K,0.0376299748227834,A,6,1.1731967041971829e-12,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+phylum.Actinobacteria.id.400,N-acetylhistidine levels,ALMS1P,eGFR,K,0.0107404937736103,A,8,6.124286172383562e-11,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+family.Coriobacteriaceae.id.811,N-acetylphenylalanine levels,ALMS1P,eGFR,K,0.0254828300352303,A,9,1.1201589561835695e-16,GTEx_Adipose_Subcutaneous,6.325927532665116e-22
+phylum.Euryarchaeota.id.55,N-acetylhistidine levels,ALMS1P,eGFR,K,0.0368098824015661,A,8,6.163032430157576e-14,GTEx_Adipose_Subcutaneous,6.325927532665116e-22

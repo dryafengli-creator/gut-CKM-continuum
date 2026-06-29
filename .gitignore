@@ -1,0 +1,6 @@
+﻿__pycache__/
+*.pyc
+*.local.md
+mcp_local.json
+.DS_Store
+

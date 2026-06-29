@@ -1,0 +1,49 @@
+source,accession,title,organism,data_type,n_runs,n_downloadable,status,query,download
+SRA/ENA,PRJDB37437,M066 (CRX1645397),human gut metagenome,WGS,61,0,Controlled/Unreleased,IgA nephropathy,ENA filereport PRJDB37437
+SRA/ENA,PRJNA1274372,S1_679,metagenome,AMPLICON,31,31,Released/Public,IgA nephropathy,ENA filereport PRJNA1274372
+SRA/ENA,PRJNA1125592,16s of gut,metagenome,AMPLICON,146,146,Released/Public,IgA nephropathy,ENA filereport PRJNA1125592
+SRA/ENA,PRJNA991981,16Sseq of stool,metagenome,AMPLICON,62,62,Released/Public,IgA nephropathy,ENA filereport PRJNA991981
+SRA/ENA,PRJNA1480656,ZZYUP.338F_806R.,metagenome,AMPLICON,89,0,Controlled/Unreleased,chronic kidney disease,ENA filereport PRJNA1480656
+SRA/ENA,PRJNA1450855,16S rRNA amplicon sequencing of rat fecal sample: Ctrl_04,rat metagenome,AMPLICON,15,15,Released/Public,chronic kidney disease,ENA filereport PRJNA1450855
+SRA/ENA,PRJNA1426913,chronic kidney disease,mouse metagenome,OTHER,5,5,Released/Public,chronic kidney disease,ENA filereport PRJNA1426913
+SRA/ENA,PRJNA1418212,Shotgun metagenomic sequencing of urinary microbiota,urine metagenome,WGS,22,22,Released/Public,chronic kidney disease,ENA filereport PRJNA1418212
+SRA/ENA,PRJNA1373204,Fecal sample,mouse metagenome,AMPLICON,35,35,Released/Public,chronic kidney disease,ENA filereport PRJNA1373204
+SRA/ENA,PRJNA1346239,non-dialysis chronic kidney disease before received probiotics,human gut metagenome,AMPLICON,30,30,Released/Public,chronic kidney disease,ENA filereport PRJNA1346239
+SRA/ENA,PRJNA1346282,BC29_7417_4,metagenome,AMPLICON,142,142,Released/Public,chronic kidney disease,ENA filereport PRJNA1346282
+SRA/ENA,PRJNA832919,25S rRNA of Homo sapienshuman feces,human feces metagenome,POOLCLONE,44,44,Released/Public,end stage renal disease,ENA filereport PRJNA832919
+SRA/ENA,PRJNA449784,Gut microbiota drives an adverse metabolic landscape in end-stage renal disease,human metagenome,WGS,292,292,Released/Public,end stage renal disease,ENA filereport PRJNA449784
+SRA/ENA,PRJNA1430135,LSL2.338F_806R,Homo sapiens,AMPLICON,26,26,Released/Public,hemodialysis,ENA filereport PRJNA1430135
+SRA/ENA,PRJNA1367528,16S rRNA amplicon sequencing of human gut microbiota,human gut metagenome,AMPLICON,177,177,Released/Public,hemodialysis,ENA filereport PRJNA1367528
+SRA/ENA,PRJNA1395257,Nanopore metagenomic-Seq of homo sapiens: Peritoneal dialysis fluid,human metagenome,WGS,176,0,Controlled/Unreleased,peritoneal dialysis,ENA filereport PRJNA1395257
+SRA/ENA,PRJNA1393396,Fecal Baseline,human metagenome,AMPLICON,127,127,Released/Public,peritoneal dialysis,ENA filereport PRJNA1393396
+SRA/ENA,PRJNA1328156,WGS of Homo spaiens: adult lung,human lung metagenome,WGS,175,175,Released/Public,peritoneal dialysis,ENA filereport PRJNA1328156
+SRA/ENA,PRJNA1270737,Nanopore targeted-Seq of homo sapiens: Peritoneal dialysis fluid,human metagenome,WGS,177,0,Controlled/Unreleased,peritoneal dialysis,ENA filereport PRJNA1270737
+SRA/ENA,PRJNA1270715,Nanopore targeted-Seq of homo sapiens: Peritoneal dialysis fluid,human metagenome,AMPLICON,201,0,Controlled/Unreleased,peritoneal dialysis,ENA filereport PRJNA1270715
+SRA/ENA,PRJNA1212711,Peritoneal dialysis patients without ultrafiltration stool RNA-Seq,Homo sapiens,RNA-Seq,27,27,Released/Public,peritoneal dialysis,ENA filereport PRJNA1212711
+SRA/ENA,PRJNA1044279,16S_PD796,metagenome,AMPLICON,89,89,Released/Public,peritoneal dialysis,ENA filereport PRJNA1044279
+SRA/ENA,PRJNA1009267,16S rRNA gene-seq of Homo sapiens: Peritoneal dialysis fluid,human metagenome,AMPLICON,212,212,Released/Public,peritoneal dialysis,ENA filereport PRJNA1009267
+SRA/ENA,PRJNA1199682,Human intestinal bacteria sequencing,metagenome,AMPLICON,1,1,Released/Public,uremia OR uremic,ENA filereport PRJNA1199682
+SRA/ENA,PRJNA1061589,"=""DNA-seq of blood metagenome:""&amp;B376",metagenome,WCS,387,387,Released/Public,uremia OR uremic,ENA filereport PRJNA1061589
+SRA/ENA,PRJNA934347,Gut microbiome of Homo sapiens: dyalisis patients,human gut metagenome,AMPLICON,52,52,Released/Public,uremia OR uremic,ENA filereport PRJNA934347
+SRA/ENA,PRJNA843561,Stool sample,metagenome,AMPLICON,10,10,Released/Public,uremia OR uremic,ENA filereport PRJNA843561
+SRA/ENA,PRJNA692608,16S amplicon sequencing of cecal fluid,Rattus norvegicus,AMPLICON,75,75,Released/Public,uremia OR uremic,ENA filereport PRJNA692608
+SRA/ENA,PRJNA665528,Microbiome analysis of uremic mice,mouse gut metagenome,AMPLICON,33,33,Released/Public,uremia OR uremic,ENA filereport PRJNA665528
+SRA/ENA,PRJNA648141,16S amplicon sequencing of oral swab of Mus musculus,Mus musculus,AMPLICON,193,193,Released/Public,uremia OR uremic,ENA filereport PRJNA648141
+SRA/ENA,PRJNA1469662,NC_male2,metagenome,AMPLICON,43,0,Controlled/Unreleased,diabetic nephropathy OR diabetic kidney disease,ENA filereport PRJNA1469662
+SRA/ENA,PRJNA1468911,stool,mouse metagenome,AMPLICON,94,25,Released/Public,diabetic nephropathy OR diabetic kidney disease,ENA filereport PRJNA1468911
+SRA/ENA,PRJNA1439570,Gut microbiota of human,Homo sapiens,AMPLICON,60,60,Released/Public,diabetic nephropathy OR diabetic kidney disease,ENA filereport PRJNA1439570
+SRA/ENA,PRJNA1432304,RNA sequencing: WYHZF2,Mus musculus,RNA-Seq,12,11,Released/Public,diabetic nephropathy OR diabetic kidney disease,ENA filereport PRJNA1432304
+SRA/ENA,PRJNA1335138,microbial diversity in the feces of dbdb group4,mouse gut metagenome,AMPLICON,17,17,Released/Public,diabetic nephropathy OR diabetic kidney disease,ENA filereport PRJNA1335138
+SRA/ENA,PRJNA1302436,gut of Homo sapiens,human metagenome,AMPLICON,535,535,Released/Public,diabetic nephropathy OR diabetic kidney disease,ENA filereport PRJNA1302436
+SRA/ENA,PRJNA1307803,NR_27,human gut metagenome,AMPLICON,154,154,Released/Public,membranous nephropathy,ENA filereport PRJNA1307803
+SRA/ENA,PRJNA871889,16S rRNA gene sequencing of rattus norvegicus: intestinal contents of rats with primary membranous nephropathy,Rattus norvegicus,WGS,24,24,Released/Public,membranous nephropathy,ENA filereport PRJNA871889
+SRA/ENA,PRJNA698736,human oral metagenome,oral metagenome,AMPLICON,37,37,Released/Public,membranous nephropathy,ENA filereport PRJNA698736
+SRA/ENA,PRJNA752445,UMN,human gut metagenome,AMPLICON,482,482,Released/Public,membranous nephropathy,ENA filereport PRJNA752445
+SRA/ENA,PRJNA1306636,"Characteristics of Oral Microecology in Patients with Chronic Renal Failure of Dampness and Turbid Syndrome in Jiangbei District, Chongqing",metagenome,RNA-Seq,40,40,Released/Public,renal failure,ENA filereport PRJNA1306636
+SRA/ENA,PRJNA1032075,equine_fecal_DNA,gut metagenome,AMPLICON,2375,2375,Released/Public,renal failure,ENA filereport PRJNA1032075
+SRA/ENA,PRJEB42155,Illumina NovaSeq 6000 paired end sequencing; qiita_ptid_8667:12675.FIT150E3CAL,human gut metagenome,WGS,495,495,Released/Public,renal failure,ENA filereport PRJEB42155
+SRA/ENA,PRJDB11642,Illumina MiSeq paired end sequencing of SAMD00322328,mouse gut metagenome,AMPLICON,16,16,Released/Public,renal failure,ENA filereport PRJDB11642
+SRA/ENA,PRJNA791187,16S rDNA-Seq of mus musculus: mouse male cecum,mouse metagenome,AMPLICON,40,40,Released/Public,renal failure,ENA filereport PRJNA791187
+SRA/ENA,PRJDB7524,Illumina MiSeq paired end sequencing of SAMD00143512,mouse gut metagenome,AMPLICON,20,20,Released/Public,renal failure,ENA filereport PRJDB7524
+SRA/ENA,PRJDB6792,Illumina MiSeq paired end sequencing of SAMD00113054,mouse gut metagenome,AMPLICON,32,32,Released/Public,renal failure,ENA filereport PRJDB6792
+SRA/ENA,PRJDB2888,454 GS Junior sequencing of SAMD00017290,mouse gut metagenome,AMPLICON,18,18,Released/Public,renal failure,ENA filereport PRJDB2888

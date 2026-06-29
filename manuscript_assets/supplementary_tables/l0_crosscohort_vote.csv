@@ -1,0 +1,326 @@
+genus,n_cohorts,up,down,domains,consistent
+Ligilactobacillus,4,3,1,CKM,False
+Mogibacterium,4,3,1,CKM,False
+[Eubacterium] brachy group,4,3,1,CKM,False
+Actinomyces,4,2,2,CKM,False
+Dialister,4,2,2,CKM,False
+Acinetobacter,4,1,3,CKM,False
+Pseudomonas,4,1,3,CKM,False
+[Eubacterium] nodatum group,4,1,3,CKM,False
+Collinsella,3,3,0,CKM,True
+Klebsiella,3,3,0,CKM,True
+Rothia,3,3,0,KM,True
+Abiotrophia,3,2,1,CKM,False
+Akkermansia,3,2,1,CKM,False
+Blautia,3,2,1,CKM,False
+Corynebacterium,3,2,1,CKM,False
+Escherichia-Shigella,3,2,1,CKM,False
+Gemella,3,2,1,CKM,False
+HT002,3,2,1,CKM,False
+Haemophilus,3,2,1,CKM,False
+Lactobacillus,3,2,1,CKM,False
+Solobacterium,3,2,1,CKM,False
+Streptococcus,3,2,1,CKM,False
+Colidextribacter,3,1,2,CKM,False
+Dubosiella,3,1,2,CKM,False
+Faecalibaculum,3,1,2,CKM,False
+Fusobacterium,3,1,2,CKM,False
+Lautropia,3,1,2,CK,False
+Phascolarctobacterium,3,1,2,CKM,False
+Prevotella_9,3,1,2,CKM,False
+TM7x,3,1,2,CKM,False
+Veillonella,3,1,2,CK,False
+Alloprevotella,3,0,3,CKM,True
+Candidatus Saccharimonas,3,0,3,CK,True
+Family XIII UCG-001,3,0,3,KM,True
+Lachnospiraceae NK4A136 group,3,0,3,CKM,True
+Prevotella_7,3,0,3,CKM,True
+Rikenellaceae RC9 gut group,3,0,3,CK,True
+Turicibacter,3,0,3,CK,True
+Weissella,3,0,3,CKM,True
+Anaeroglobus,2,2,0,KM,True
+Cloacibacillus,2,2,0,CM,True
+Intestinibacter,2,2,0,CM,True
+Leptotrichia,2,2,0,K,True
+Limosilactobacillus,2,2,0,CM,True
+Shuttleworthia,2,2,0,K,True
+A2,2,1,1,CM,False
+Aeromonas,2,1,1,CM,False
+Alcaligenes,2,1,1,KM,False
+Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium,2,1,1,CM,False
+Atopobium,2,1,1,CK,False
+Bacteroides,2,1,1,CM,False
+Bergeyella,2,1,1,K,False
+Bifidobacterium,2,1,1,CM,False
+Bilophila,2,1,1,CM,False
+Burkholderia-Caballeronia-Paraburkholderia,2,1,1,KM,False
+Butyricimonas,2,1,1,CM,False
+CAG-352,2,1,1,CM,False
+CL500-29 marine group,2,1,1,KM,False
+Candidatus Koribacter,2,1,1,CM,False
+Comamonas,2,1,1,CK,False
+Devosia,2,1,1,CM,False
+Eggerthella,2,1,1,CM,False
+Enterococcus,2,1,1,CM,False
+Faecalitalea,2,1,1,CM,False
+Family XIII AD3011 group,2,1,1,CM,False
+GCA-900066575,2,1,1,CM,False
+Gemmatimonas,2,1,1,CK,False
+Gordonibacter,2,1,1,CM,False
+Granulicatella,2,1,1,CK,False
+Haliangium,2,1,1,CM,False
+Halomonas,2,1,1,KM,False
+Holdemanella,2,1,1,CM,False
+Lachnospiraceae UCG-004,2,1,1,CM,False
+Massilia,2,1,1,CM,False
+Megamonas,2,1,1,KM,False
+Megasphaera,2,1,1,CK,False
+Mycoplasma,2,1,1,KM,False
+NK4A214 group,2,1,1,CM,False
+Neisseria,2,1,1,CK,False
+Odoribacter,2,1,1,KM,False
+Olsenella,2,1,1,CM,False
+Oscillibacter,2,1,1,CM,False
+Paenibacillus,2,1,1,CM,False
+Peptoclostridium,2,1,1,CM,False
+Phenylobacterium,2,1,1,CM,False
+Pseudarthrobacter,2,1,1,CM,False
+Sarcina,2,1,1,CM,False
+Sphingobacterium,2,1,1,CM,False
+Sphingobium,2,1,1,CM,False
+Stenotrophomonas,2,1,1,CM,False
+Subgroup 10,2,1,1,CM,False
+Sutterella,2,1,1,CM,False
+Tumebacillus,2,1,1,CM,False
+UCG-002,2,1,1,KM,False
+Unassigned_Genus,2,1,1,CM,False
+[Eubacterium] saphenum group,2,1,1,K,False
+[Ruminococcus] gnavus group,2,1,1,CM,False
+Alistipes,2,0,2,KM,True
+Amnipila,2,0,2,K,True
+Bacillus,2,0,2,CM,True
+Butyricicoccus,2,0,2,CM,True
+Clostridium sensu stricto 1,2,0,2,CK,True
+Coprococcus,2,0,2,CM,True
+Cutibacterium,2,0,2,CM,True
+Desulfovibrio,2,0,2,CK,True
+Erysipelatoclostridium,2,0,2,CK,True
+Erysipelotrichaceae UCG-003,2,0,2,CM,True
+Faecalibacterium,2,0,2,KM,True
+Fournierella,2,0,2,CM,True
+Gaiella,2,0,2,CM,True
+Helicobacter,2,0,2,CK,True
+Hungatella,2,0,2,CM,True
+Lachnospiraceae UCG-001,2,0,2,CM,True
+Parabacteroides,2,0,2,KM,True
+Peptococcus,2,0,2,CK,True
+Prevotella,2,0,2,KM,True
+Prevotellaceae UCG-001,2,0,2,CM,True
+Ralstonia,2,0,2,CM,True
+Rikenella,2,0,2,CK,True
+Sphingomonas,2,0,2,CK,True
+Tuzzerella,2,0,2,CM,True
+[Eubacterium] ruminantium group,2,0,2,CM,True
+[Eubacterium] siraeum group,2,0,2,CM,True
+[Eubacterium] xylanophilum group,2,0,2,CM,True
+Acidaminococcus,1,1,0,C,True
+Allobaculum,1,1,0,M,True
+Cardiobacterium,1,1,0,K,True
+Christensenellaceae R-7 group,1,1,0,C,True
+Citrobacter,1,1,0,C,True
+Coprobacter,1,1,0,C,True
+Coxiella,1,1,0,M,True
+Cryptobacterium,1,1,0,K,True
+Dietzia,1,1,0,M,True
+Dorea,1,1,0,C,True
+Eggerthia,1,1,0,K,True
+Eisenbergiella,1,1,0,M,True
+Eubacterium,1,1,0,M,True
+F0332,1,1,0,K,True
+Filifactor,1,1,0,K,True
+Flexilinea,1,1,0,K,True
+Fretibacterium,1,1,0,K,True
+Fusicatenibacter,1,1,0,C,True
+Hafnia-Obesumbacterium,1,1,0,M,True
+Ileibacterium,1,1,0,M,True
+Lachnospiraceae NC2004 group,1,1,0,C,True
+Lacunisphaera,1,1,0,M,True
+Lampropedia,1,1,0,M,True
+Leptolyngbya ANT.L52.2,1,1,0,K,True
+Leucobacter,1,1,0,M,True
+Lysobacter,1,1,0,M,True
+MND1,1,1,0,M,True
+Methanobrevibacter,1,1,0,C,True
+Mobiluncus,1,1,0,K,True
+Mucilaginibacter,1,1,0,M,True
+Nitriliruptor,1,1,0,M,True
+Novosphingobium,1,1,0,M,True
+Occallatibacter,1,1,0,M,True
+Ottowia,1,1,0,M,True
+Pajaroellobacter,1,1,0,M,True
+Parvimonas,1,1,0,M,True
+Pediococcus,1,1,0,C,True
+Peptoanaerobacter,1,1,0,K,True
+Phocaeicola,1,1,0,K,True
+Polycyclovorans,1,1,0,M,True
+Pseudobutyrivibrio,1,1,0,K,True
+Pseudochrobactrum,1,1,0,M,True
+Pseudocitrobacter,1,1,0,M,True
+Pseudolabrys,1,1,0,M,True
+Pseudopropionibacterium,1,1,0,K,True
+Rhodanobacter,1,1,0,M,True
+Rhodobacter,1,1,0,K,True
+Rubrobacter,1,1,0,M,True
+Scardovia,1,1,0,K,True
+Sellimonas,1,1,0,M,True
+Slackia,1,1,0,K,True
+Sporosarcina,1,1,0,M,True
+Terracidiphilus,1,1,0,M,True
+Terrisporobacter,1,1,0,M,True
+Thermomonas,1,1,0,M,True
+ASF356,1,0,1,C,True
+Acetatifactor,1,0,1,C,True
+Acetobacter,1,0,1,C,True
+Achromobacter,1,0,1,C,True
+Acidibacter,1,0,1,C,True
+Acidovorax,1,0,1,C,True
+Adhaeribacter,1,0,1,C,True
+Adlercreutzia,1,0,1,M,True
+Agathobacter,1,0,1,M,True
+Aliivibrio,1,0,1,C,True
+Allisonella,1,0,1,M,True
+Anaeroplasma,1,0,1,C,True
+Anaerostipes,1,0,1,C,True
+Aquabacterium,1,0,1,C,True
+Azospirillum,1,0,1,C,True
+Azotobacter,1,0,1,C,True
+Barnesiella,1,0,1,M,True
+Bombilactobacillus,1,0,1,K,True
+Bosea,1,0,1,C,True
+Brevundimonas,1,0,1,C,True
+Brucella,1,0,1,K,True
+Bryobacter,1,0,1,C,True
+Bulleidia,1,0,1,K,True
+Caldicoprobacter,1,0,1,K,True
+Campylobacter,1,0,1,K,True
+Candidatus Arthromitus,1,0,1,C,True
+Candidatus Solibacter,1,0,1,C,True
+Capnocytophaga,1,0,1,K,True
+Castellaniella,1,0,1,M,True
+Catenibacterium,1,0,1,C,True
+Caulobacter,1,0,1,C,True
+Centipeda,1,0,1,K,True
+Christensenella,1,0,1,C,True
+Chryseobacterium,1,0,1,C,True
+Chryseomicrobium,1,0,1,K,True
+Clostridioides,1,0,1,C,True
+Companilactobacillus,1,0,1,C,True
+Coprobacillus,1,0,1,C,True
+Coriobacteriaceae UCG-002,1,0,1,C,True
+Cupriavidus,1,0,1,C,True
+Delftia,1,0,1,C,True
+Desulfoplanes,1,0,1,K,True
+Dysgonomonas,1,0,1,C,True
+Enhydrobacter,1,0,1,C,True
+Enterobacter,1,0,1,K,True
+Enterorhabdus,1,0,1,C,True
+Epulopiscium,1,0,1,C,True
+Erysipelotrichaceae UCG-006,1,0,1,C,True
+F0058,1,0,1,K,True
+Facklamia,1,0,1,C,True
+Falsochrobactrum,1,0,1,C,True
+Fastidiosipila,1,0,1,C,True
+Flavisolibacter,1,0,1,C,True
+Frisingicoccus,1,0,1,M,True
+Gilliamella,1,0,1,K,True
+Halocella,1,0,1,K,True
+Harryflintia,1,0,1,C,True
+Hespellia,1,0,1,C,True
+Holdemania,1,0,1,M,True
+Hydrogenophaga,1,0,1,C,True
+Incertae Sedis,1,0,1,C,True
+Intestinimonas,1,0,1,C,True
+Janthinobacterium,1,0,1,C,True
+Jeotgalicoccus,1,0,1,C,True
+Kingella,1,0,1,K,True
+Kocuria,1,0,1,C,True
+Lachnoclostridium,1,0,1,M,True
+Lachnospira,1,0,1,M,True
+Lachnospiraceae AC2044 group,1,0,1,C,True
+Lachnospiraceae ND3007 group,1,0,1,M,True
+Lachnospiraceae UCG-003,1,0,1,M,True
+Lachnospiraceae UCG-006,1,0,1,C,True
+Lachnospiraceae UCG-010,1,0,1,M,True
+Lactiplantibacillus,1,0,1,C,True
+Lactococcus,1,0,1,C,True
+Lentimicrobium,1,0,1,K,True
+Leuconostoc,1,0,1,C,True
+Limnohabitans,1,0,1,C,True
+Macrococcus,1,0,1,C,True
+Mannheimia,1,0,1,M,True
+Marvinbryantia,1,0,1,C,True
+Methylobacterium-Methylorubrum,1,0,1,C,True
+Mitsuokella,1,0,1,M,True
+Monoglobus,1,0,1,C,True
+Moraxella,1,0,1,K,True
+Mucispirillum,1,0,1,C,True
+Muribaculum,1,0,1,C,True
+Mycobacterium,1,0,1,C,True
+Nitrospira,1,0,1,C,True
+Nocardioides,1,0,1,C,True
+Ochrobactrum,1,0,1,M,True
+Paeniclostridium,1,0,1,K,True
+Paracoccus,1,0,1,K,True
+Paraprevotella,1,0,1,M,True
+Parapusillimonas,1,0,1,M,True
+Parasutterella,1,0,1,M,True
+Paucilactobacillus,1,0,1,C,True
+Pedobacter,1,0,1,C,True
+Pelomonas,1,0,1,C,True
+Peptostreptococcus,1,0,1,M,True
+Photobacterium,1,0,1,C,True
+Pontibacter,1,0,1,C,True
+Porphyromonas,1,0,1,K,True
+Prevotellaceae NK3B31 group,1,0,1,C,True
+Pseudoalteromonas,1,0,1,C,True
+Pseudooceanicola,1,0,1,C,True
+Pseudoxanthomonas,1,0,1,C,True
+Pygmaiobacter,1,0,1,C,True
+RB41,1,0,1,C,True
+Raoultella,1,0,1,C,True
+Romboutsia,1,0,1,C,True
+Roseateles,1,0,1,C,True
+Roseburia,1,0,1,M,True
+Ruminococcus,1,0,1,C,True
+SWB02,1,0,1,C,True
+Sandaracinus,1,0,1,C,True
+Sediminibacterium,1,0,1,C,True
+Selenomonas,1,0,1,K,True
+Serratia,1,0,1,C,True
+Simonsiella,1,0,1,K,True
+Snodgrassella,1,0,1,K,True
+Solirubrobacter,1,0,1,C,True
+Sphingoaurantiacus,1,0,1,C,True
+Staphylococcus,1,0,1,C,True
+Streptomyces,1,0,1,C,True
+Subdoligranulum,1,0,1,C,True
+TM7a,1,0,1,C,True
+Thermobacillus,1,0,1,K,True
+Treponema,1,0,1,K,True
+Tyzzerella,1,0,1,M,True
+UBA1819,1,0,1,C,True
+UCG-003,1,0,1,M,True
+UCG-005,1,0,1,C,True
+Ureibacillus,1,0,1,K,True
+Vibrio,1,0,1,C,True
+Woeseia,1,0,1,K,True
+Wolinella,1,0,1,K,True
+Yersinia,1,0,1,C,True
+[Clostridium] innocuum group,1,0,1,C,True
+[Eubacterium] eligens group,1,0,1,M,True
+[Eubacterium] fissicatena group,1,0,1,C,True
+[Eubacterium] hallii group,1,0,1,C,True
+[Eubacterium] ventriosum group,1,0,1,M,True
+[Ruminococcus] gauvreauii group,1,0,1,C,True
+[Ruminococcus] torques group,1,0,1,C,True
+possible genus Sk018,1,0,1,M,True

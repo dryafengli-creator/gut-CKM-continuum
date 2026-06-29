@@ -1,0 +1,126 @@
+metab,trait,n_genes,n_outcomes,domains,n_chains
+GCST90200690,N-acetyl-1-methylhistidine levels,4,4,CK,198
+GCST90200136,Cerotoylcarnitine (C26) levels,11,5,CKM,185
+GCST90199961,Methionine sulfone levels,15,7,CKM,157
+GCST90199735,N-acetylhistidine levels,5,6,CKM,156
+GCST90200384,Guanidinoacetate levels,6,5,KM,134
+GCST90200364,Cysteinylglycine levels,9,3,KM,129
+GCST90200139,Dihomo-linolenoylcarnitine (C20:3n3 or 6) levels,10,4,CKM,127
+GCST90200135,Arachidoylcarnitine (C20) levels,10,4,CK,124
+GCST90199799,Glutarylcarnitine (c5-dc) levels,9,4,CKM,117
+GCST90199743,Stearoylcarnitine (C18) levels,8,5,CKM,117
+GCST90200676,N-acetylglutamine levels,4,4,CK,113
+GCST90199666,Palmitoylcarnitine (C16) levels,7,5,CKM,111
+GCST90200147,"N,N,N-trimethyl-5-aminovalerate levels",6,4,K,98
+GCST90200677,N-acetylphenylalanine levels,4,4,CK,94
+GCST90200675,N-acetyltyrosine levels,5,4,CK,89
+GCST90200673,Butyrylcarnitine (C4) levels,7,5,CKM,87
+GCST90199669,Acetylcarnitine (c2) levels,5,4,CK,86
+GCST90200015,N-acetylkynurenine (2) levels,4,4,CK,85
+GCST90199730,Myristoylcarnitine (C14) levels,5,4,CK,73
+GCST90200137,Lignoceroylcarnitine (C24) levels,8,5,CKM,72
+GCST90199868,N-acetyl-3-methylhistidine levels,5,4,CK,72
+GCST90199927,Histidine betaine (hercynine) levels,3,4,CK,68
+GCST90199959,O-sulfo-l-tyrosine levels,2,7,CKM,68
+GCST90199883,Cysteinylglycine disulfide levels,9,3,KM,64
+GCST90199708,Propionylcarnitine (c3) levels,6,4,CK,64
+GCST90200150,Arachidonoylcarnitine (C20:4) levels,10,6,CKM,62
+GCST90199774,Oleoylcarnitine (C18:1) levels,6,4,CK,60
+GCST90200144,Dihomo-linoleoylcarnitine (C20:2) levels,6,4,CK,60
+GCST90199929,Margaroylcarnitine (C17) levels,5,4,CK,59
+GCST90200149,Ximenoylcarnitine (C26:1) levels,9,4,CK,57
+GCST90200288,N-acetylleucine levels,4,4,CK,57
+GCST90199802,Beta-hydroxyisovaleroylcarnitine levels,5,2,K,53
+GCST90200148,Eicosenoylcarnitine (C20:1) levels,5,4,CK,52
+GCST90200345,S-adenosylhomocysteine (SAH) levels,5,1,K,50
+GCST90200234,Picolinoylglycine levels,3,3,KM,49
+GCST90199813,Deoxycarnitine levels,3,2,CK,48
+GCST90200022,Glycochenodeoxycholate 3-sulfate levels,2,3,K,48
+GCST90199747,Isovalerylcarnitine (C5) levels,8,5,CKM,46
+GCST90200205,3-indoleglyoxylic acid levels,3,3,CK,46
+GCST90200323,Creatine levels,2,4,KM,46
+GCST90199930,(R)-3-hydroxybutyrylcarnitine levels,2,4,CK,44
+GCST90200132,Linolenoylcarnitine (C18:3) levels,5,4,CK,43
+GCST90200693,Glycochenodeoxycholate glucuronide (1) levels,4,2,CK,42
+GCST90200101,Pimeloylcarnitine/3-methyladipoylcarnitine (C7-DC) levels,2,3,CK,41
+GCST90200127,Behenoylcarnitine (C22) levels,6,5,CKM,40
+GCST90199916,Carnitine C18:2 levels,6,4,CK,36
+GCST90199691,1-methylhistidine levels,4,5,CK,36
+GCST90199637,N-acetylglutamate levels,2,3,K,36
+GCST90199848,Succinylcarnitine (C4DC) levels,5,1,K,35
+GCST90200184,3-formylindole levels,3,3,CK,33
+GCST90199971,3-methylglutarylcarnitine (2) levels,2,3,CK,33
+GCST90200419,Glutamine levels,2,2,K,29
+GCST90199741,Gamma-glutamylglycine levels,1,2,CK,28
+GCST90199698,Isobutyrylcarnitine (C4) levels,3,3,CK,27
+GCST90200143,Nervonoylcarnitine (C24:1) levels,10,5,CKM,24
+GCST90199757,"1,3,7-trimethylurate levels",3,1,K,24
+GCST90199923,N-palmitoylglycine levels,3,2,KM,24
+GCST90200310,3-aminoisobutyrate levels,3,3,CK,24
+GCST90199621,Carnitine levels,1,2,K,24
+GCST90199782,Glutamine degradant levels,1,4,KM,24
+GCST90200192,"N,N-dimethylalanine levels",1,5,CK,23
+GCST90200110,Palmitoleoylcarnitine (C16:1) levels,5,3,CK,22
+GCST90199841,Glycocholenate sulfate levels,2,3,CK,21
+GCST90200684,N-acetyl-aspartyl-glutamate (naag) levels,5,2,KM,19
+GCST90199668,Hexanoylcarnitine levels,4,2,K,18
+GCST90200307,Urate levels,2,2,CK,18
+GCST90200707,Glycine levels,1,2,CK,18
+GCST90199833,Hexanoylglutamine levels,5,3,K,17
+GCST90200158,3-hydroxyoleoylcarnitine levels,5,4,CK,17
+GCST90200146,Docosahexaenoylcarnitine (C22:6) levels,3,2,K,17
+GCST90200454,Kynurenate levels,1,2,K,17
+GCST90199816,"3,4-dihydroxybutyrate levels",4,2,KM,16
+GCST90199992,Octadecanedioylcarnitine (C18-DC) levels,4,2,K,16
+GCST90200235,Succinoyltaurine levels,4,2,KM,16
+GCST90200086,Arachidonoylcholine levels,3,2,KM,16
+GCST90199815,1-ribosyl-imidazoleacetate levels,2,2,CK,16
+GCST90199912,N-oleoyltaurine levels,2,1,M,16
+GCST90199922,Prolylglycine levels,2,3,KM,15
+GCST90200261,S-carboxyethylcysteine levels,2,5,CK,15
+GCST90200315,Gamma-glutamylhistidine levels,2,1,K,14
+GCST90200266,"Cis-3,4-methyleneheptanoylcarnitine levels",1,2,C,14
+GCST90200262,N-succinyl-phenylalanine levels,2,1,K,13
+GCST90200305,2-aminobutyrate levels,2,2,K,13
+GCST90200280,5-oxoproline levels,2,2,K,12
+GCST90199686,Indolepropionate levels,1,1,K,12
+GCST90199817,Indoleacetylglutamine levels,1,1,K,12
+GCST90200432,Threonine levels,1,2,K,12
+GCST90200253,Vanillic acid glycine levels,2,3,K,11
+GCST90200415,Serine levels,4,2,CK,10
+GCST90199749,Gamma-glutamylthreonine levels,1,2,K,10
+GCST90199889,"2R,3R-dihydroxybutyrate levels",1,2,K,10
+GCST90199717,1-methyl-4-imidazoleacetate levels,2,2,CK,9
+GCST90200321,Cholate levels,2,2,KM,9
+GCST90200203,Indoleacetoylcarnitine levels,1,1,K,9
+GCST90199753,Gamma-glutamyltryptophan levels,1,1,C,8
+GCST90199736,Alpha-hydroxyisovalerate levels,1,1,K,7
+GCST90199882,"2s,3R-dihydroxybutyrate levels",1,1,M,7
+GCST90200151,5-dodecenoylcarnitine (C12:1) levels,1,1,C,7
+GCST90200295,Gamma-glutamyltyrosine levels,1,1,C,7
+GCST90200236,Undecenoylcarnitine (C11:1) levels,2,1,K,6
+GCST90200375,Gamma-glutamylglutamate levels,2,2,C,6
+GCST90200424,Dimethylglycine levels,2,1,M,6
+GCST90199784,Cysteine-glutathione disulfide levels,1,1,C,6
+GCST90199891,S-methylcysteine levels,1,1,K,6
+GCST90199948,S-allylcysteine levels,1,1,K,6
+GCST90200287,N-acetylvaline levels,1,3,K,6
+GCST90200292,Trans-4-hydroxyproline levels,1,1,K,6
+GCST90200172,3-carboxy-4-methyl-5-pentyl-2-furanpropionate (3-CMPFP) levels,3,3,CK,5
+GCST90199839,Taurocholenate sulfate levels,1,1,C,5
+GCST90199970,Octadecenedioylcarnitine (C18:1-DC) levels,1,2,K,5
+GCST90200201,6-bromotryptophan levels,1,1,K,5
+GCST90200322,Beta-hydroxyisovalerate levels,1,1,K,5
+GCST90200371,3-(4-hydroxyphenyl)lactate levels,2,1,K,4
+GCST90199800,Tiglylcarnitine (C5:1-DC) levels,1,2,K,4
+GCST90200301,Gamma-glutamylglutamine levels,1,2,K,4
+GCST90200361,Beta-alanine levels,1,2,K,4
+GCST90200425,Betaine levels,3,2,KM,3
+GCST90199836,N-methylproline levels,1,1,M,3
+GCST90200179,Glyco-beta-muricholate levels,1,1,C,3
+GCST90200379,Hypotaurine levels,1,1,M,3
+GCST90199664,Phenyllactate (pla) levels,1,1,C,2
+GCST90199683,Indoleacetate levels,1,1,K,2
+GCST90199719,Tauro-beta-muricholate levels,1,1,C,2
+GCST90199759,Indolebutyrate levels,1,1,K,2
+GCST90199779,Gamma-glutamyl-2-aminobutyrate levels,1,1,K,2

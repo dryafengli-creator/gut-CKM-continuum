@@ -1,0 +1,10 @@
+metabolite,analyte,approx_MW,chem_class,biogenesis,LCMS_detectable,causal_renal_outcomes,causal_cvd_outcomes,n_L4_genes,n_CKM_overlap_genes,top_L4_genes
+indolepropionate,Indole-3-propionate (IPA),190.1,indole,色氨酸 (Clostridium),Y,"eGFR(b=-0.000,p=0.03)","T2D(b=-0.004,p=0.021)",21,5,ZNF160;POR;PMS2P5;HOPX;EIF3B;CAPN12
+indoxyl_sulfate,3-Indoxyl sulfate (IS),212.0,indole 硫酸酯,色氨酸→吲哚→肝硫酸化,Y,"DKD(b=-0.022,p=0.036)",-,17,0,ATP8B3;NPIPP1;PPP4R1;EXT2;IFITM4P;MARCH1
+imidazole_propionate,Imidazole propionate (ImP),141.1,咪唑衍生物,组氨酸 (菌 UrdA),Y,"DKD(b=+0.008,p=0.019)",-,13,2,BCHE;ZNF561;ARHGAP9;ST6GALNAC2;MMAA;KLHL7
+hippurate,Hippuric acid,180.1,酰基甘氨酸,多酚/苯甲酸→甘氨酸结合,Y,-,"AF(b=+0.005,p=0.029)",19,1,RP11-218F10.3;RPL23AP1;IFITM4P;CCDC90B;HLA-F-AS1;RP11-33B1.1
+kynurenine,L-Kynurenine,209.1,氨基酸代谢物,色氨酸 IDO/TDO 通路,Y,-,-,20,0,CTSF;MYL5;B3GNT1;CMAHP;MFSD7;FKBP9
+p_cresol_sulfate,p-Cresyl sulfate (PCS),187.0,酚硫酸酯,酪氨酸→对甲酚→硫酸化,Y,-,-,19,0,C4orf32;EXT2;ATP8B3;P2RX6;STARD10;CCDC90B
+phenylacetylglutamine,Phenylacetylglutamine (PAG),265.1,酰基谷氨酰胺,苯丙氨酸→苯乙酸+谷氨酰胺,Y,-,-,15,0,C4orf32;CCDC90B;MARCH1;RP11-218F10.3;FAM181B;TPM3P9
+indolelactate,Indole-3-lactate (ILA),206.1,indole,色氨酸 (Lactobacillus),Y,-,-,13,0,PPFIBP2;RBCK1;SIGLEC12;SNORD14A;MYL5;MAP3K10
+TMAO,Trimethylamine N-oxide,76.08,amine oxide,肠菌 TMA + 肝 FMO3,Y,-,-,9,0,C19orf44;ZNF30;ZNF582-AS1;ARMC2;UBA6;ZNF667
